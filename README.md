@@ -1,7 +1,7 @@
 # Superstore-Sales-and-Profitability-Analysis
 The Superstore Sales and Profitability analysis objective is to enable management to monitor sales performance, profitability, customer behavior, and regional performance.
 
-##The Superstore Business Intelligence analysis demonstrates how data can be transformed into actionable business information using Microsoft Power BI.
+## The Superstore Business Intelligence analysis demonstrates how data can be transformed into actionable business information using Microsoft Power BI.
 
 The dashboard provides management with a consolidated view of revenue, profit, orders, average sales, profit margin, customer segments, product categories, products, shipping methods, and geographical performance.
 
